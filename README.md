@@ -109,7 +109,7 @@ Known cross-version caveat: never compare metric VALUES across report versions â
 held-out collision counts for C-it1 are degenerate (incomplete 26-letter derivation) in
 all versions and differ cosmetically between them; every version records miss.
 
-## 6. Corpus witness note (COMPLETE BEFORE SHARING)
+## 6. Corpus witness note
 
 `liber_al.txt` was transcribed from: **Aleister Crowley's Four Books of Magick: Book Four, Liber ABA**, retrieved
 **10 December, 2026**. Typography normalized to ASCII (straight apostrophes; guillemets
