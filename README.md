@@ -111,14 +111,16 @@ all versions and differ cosmetically between them; every version records miss.
 
 ## 6. Corpus witness note (COMPLETE BEFORE SHARING)
 
-`liber_al.txt` was transcribed from: **[SOURCE URL / EDITION — fill in]**, retrieved
-**[DATE — fill in]**. Typography normalized to ASCII (straight apostrophes; guillemets
+`liber_al.txt` was transcribed from: **Aleister Crowley's Four Books of Magick: Book Four, Liber ABA**, retrieved
+**10 December, 2026**. Typography normalized to ASCII (straight apostrophes; guillemets
 retained). Multi-line verses joined with single spaces preserving word order. The
 following merged-verse headers in the source were resolved by allocating bodies per the
 standard edition: **II:1–5, II:8–9, III:1–2, III:6–9** — this is the one human
 intervention in the corpus; verify against the intended witness before treating results
 as edition-specific. Lineation information was NOT preserved (flat file by design);
 the manuscript-aware tokenization fork therefore remains approximate throughout.
+
+Crowley, Aleister. Aleister Crowley's Four Books of Magick: Book Four, Liber ABA. Introduction by Stephen Skinner. London: Watkins Publishing, 2021.
 
 Registry hash of the pre-committed rulesets: `600942aaba40c196` (16 variants).
 
