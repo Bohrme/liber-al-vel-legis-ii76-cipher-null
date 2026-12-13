@@ -1,0 +1,115 @@
+GATE 0 OK — 220 verses loaded (I=66, II=79, III=75)
+Dictionary: loaded
+Ruleset registry hash: 600942aaba40c196 (16 variants)
+
+N_effective_tests = 16; adjusted noise threshold = 99.69th pct
+Survival bar: one-sided extremeness p_ext = min(P(null>=real), P(null<=real)) must be <= 0.31% on EVERY seed.
+Unusually LOW scores are flagged ANTI-EXTREME and are never findings.
+Survivor listing additionally requires D3 = hit and non-TRIVIAL.
+Controls per ruleset per seed = 10000; seeds = [418, 93]
+
+=== PASS 1: REAL SEQUENCE vs EXECUTED NULL (per ruleset) ===
+fam it scope    tok         cons   par worst p_ext  min z  d3          flags
+--------------------------------------------------------------------------------------------
+A   1  chapter  print          9  3.00      58.11%  -0.35  miss         (SEED-SENSITIVE) (not extreme)
+     seed 418: P(null>=real)= 81.90%  P(null<=real)= 57.10%  p_ext= 57.10%  z=-0.35
+     seed 93: P(null>=real)= 82.12%  P(null<=real)= 58.11%  p_ext= 58.11%  z=-0.34
+A   1  whole    print          9  3.00      52.64%  -0.87  miss         (SEED-SENSITIVE) (not extreme)
+     seed 418: P(null>=real)=100.00%  P(null<=real)= 51.47%  p_ext= 51.47%  z=-0.87
+     seed 93: P(null>=real)=100.00%  P(null<=real)= 52.64%  p_ext= 52.64%  z=-0.85
+A   1  chapter  manuscript     9  3.00      68.97%   0.25  miss         (SEED-SENSITIVE) (not extreme)
+     seed 418: P(null>=real)= 68.97%  P(null<=real)= 85.14%  p_ext= 68.97%  z= 0.25
+     seed 93: P(null>=real)= 67.74%  P(null<=real)= 84.70%  p_ext= 67.74%  z= 0.26
+A   1  whole    manuscript     9  3.00      86.15%  -0.39  miss         (not extreme)
+     seed 418: P(null>=real)=100.00%  P(null<=real)= 86.11%  p_ext= 86.11%  z=-0.39
+     seed 93: P(null>=real)=100.00%  P(null<=real)= 86.15%  p_ext= 86.15%  z=-0.39
+A   2  chapter  print         10  2.50      56.86%  -0.27  miss         (not extreme)
+     seed 418: P(null>=real)= 76.95%  P(null<=real)= 56.54%  p_ext= 56.54%  z=-0.27
+     seed 93: P(null>=real)= 76.08%  P(null<=real)= 56.86%  p_ext= 56.86%  z=-0.26
+A   2  whole    print         11  2.75      47.40%   0.57  miss         (not extreme)
+     seed 418: P(null>=real)= 47.40%  P(null<=real)= 87.65%  p_ext= 47.40%  z= 0.58
+     seed 93: P(null>=real)= 47.37%  P(null<=real)= 87.34%  p_ext= 47.37%  z= 0.57
+A   2  chapter  manuscript     9  2.25      50.20%  -0.53  miss         (SEED-SENSITIVE) (not extreme)
+     seed 418: P(null>=real)= 85.51%  P(null<=real)= 49.57%  p_ext= 49.57%  z=-0.53
+     seed 93: P(null>=real)= 84.96%  P(null<=real)= 50.20%  p_ext= 50.20%  z=-0.51
+A   2  whole    manuscript    10  2.50      57.86%   0.33  miss         (not extreme)
+     seed 418: P(null>=real)= 57.86%  P(null<=real)= 84.58%  p_ext= 57.86%  z= 0.33
+     seed 93: P(null>=real)= 57.74%  P(null<=real)= 84.43%  p_ext= 57.74%  z= 0.33
+B   1  chapter  print         12  4.00      29.52%   1.37  miss         (SEED-SENSITIVE) (not extreme)
+     seed 418: P(null>=real)= 28.39%  P(null<=real)= 99.63%  p_ext= 28.39%  z= 1.40
+     seed 93: P(null>=real)= 29.52%  P(null<=real)= 99.67%  p_ext= 29.52%  z= 1.37
+B   1  whole    print         12  4.00      39.12%   1.20  miss         (not extreme)
+     seed 418: P(null>=real)= 38.70%  P(null<=real)= 99.30%  p_ext= 38.70%  z= 1.21
+     seed 93: P(null>=real)= 39.12%  P(null<=real)= 99.35%  p_ext= 39.12%  z= 1.20
+B   2  chapter  print         12  3.00      47.77%   0.71  miss         (not extreme)
+     seed 418: P(null>=real)= 47.27%  P(null<=real)= 93.22%  p_ext= 47.27%  z= 0.72
+     seed 93: P(null>=real)= 47.77%  P(null<=real)= 93.32%  p_ext= 47.77%  z= 0.71
+B   2  whole    print         12  3.00      60.72%   0.39  miss         (not extreme)
+     seed 418: P(null>=real)= 60.43%  P(null<=real)= 87.95%  p_ext= 60.43%  z= 0.39
+     seed 93: P(null>=real)= 60.72%  P(null<=real)= 88.18%  p_ext= 60.72%  z= 0.40
+C   1  chapter  print          0  0.00     100.00%   0.00  miss         TRIVIAL ANTI-EXTREME
+     seed 418: P(null>=real)=100.00%  P(null<=real)=100.00%  p_ext=100.00%  z= 0.00
+     seed 93: P(null>=real)=100.00%  P(null<=real)=100.00%  p_ext=100.00%  z= 0.00
+C   1  whole    print          0  0.00     100.00%   0.00  miss         TRIVIAL ANTI-EXTREME
+     seed 418: P(null>=real)=100.00%  P(null<=real)=100.00%  p_ext=100.00%  z= 0.00
+     seed 93: P(null>=real)=100.00%  P(null<=real)=100.00%  p_ext=100.00%  z= 0.00
+C   2  chapter  print         14  3.50      13.93%   1.72  hit          ANTI-EXTREME
+     seed 418: P(null>=real)= 13.93%  P(null<=real)=100.00%  p_ext= 13.93%  z= 1.72
+     seed 93: P(null>=real)= 13.85%  P(null<=real)=100.00%  p_ext= 13.85%  z= 1.73
+C   2  whole    print         14  3.50      13.93%   1.72  hit          ANTI-EXTREME
+     seed 418: P(null>=real)= 13.93%  P(null<=real)=100.00%  p_ext= 13.93%  z= 1.72
+     seed 93: P(null>=real)= 13.85%  P(null<=real)=100.00%  p_ext= 13.85%  z= 1.73
+
+output strings (mechanical only, first 60 chars):
+  Ait1(chapter,print): 'arpstoval'  residues=5
+  Ait1(whole,print): ''  residues=5
+  Ait1(chapter,manuscript): 'arpstoval'  residues=4
+  Ait1(whole,manuscript): ''  residues=4
+  Ait2(chapter,print): 'pssegpttbggb'  residues=4
+  Ait2(whole,print): 'kkket'  residues=3
+  Ait2(chapter,manuscript): 'pssegpttbggb'  residues=4
+  Ait2(whole,manuscript): 'kkket'  residues=3
+  Bit1(chapter,print): '[BK][Y][X]'  residues=2
+  Bit1(whole,print): '[BK][Y][X]'  residues=2
+  Bit2(chapter,print): '[BK][R][Y][X][V][L]'  residues=2
+  Bit2(whole,print): '[BK][R][Y][X][V][L]'  residues=2
+  Cit1(chapter,print): ''  residues=1
+  Cit1(whole,print): ''  residues=1
+  Cit2(chapter,print): '2-21-22;19;19;2-14-15-6-11-19;15;18;25;25;25;19-17-10-4-11-1'  residues=0
+  Cit2(whole,print): '2-21-22;19;19;2-14-15-6-11-19;15;18;25;25;25;19-17-10-4-11-1'  residues=0
+
+=== HELD-OUT VERSES (D3, unadjusted rule set) ===
+  Ait1(chapter) on I:46: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait1(chapter) on III:47: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait1(whole) on I:46: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait1(whole) on III:47: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait2(chapter) on I:46: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait2(chapter) on III:47: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait2(whole) on I:46: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait2(whole) on III:47: miss — no digit tokens; selector-dependent rule cannot anchor
+  Bit1(chapter) on I:46: miss — constrained=17/22 (in-vocab trivially); output is skeletons, not English
+  Bit1(chapter) on III:47: miss — constrained=43/50 (in-vocab trivially); output is skeletons, not English
+  Bit1(whole) on I:46: miss — constrained=22/22 (in-vocab trivially); output is skeletons, not English
+  Bit1(whole) on III:47: miss — constrained=50/50 (in-vocab trivially); output is skeletons, not English
+  Bit2(chapter) on I:46: miss — constrained=22/22 (in-vocab trivially); output is skeletons, not English
+  Bit2(chapter) on III:47: miss — constrained=50/50 (in-vocab trivially); output is skeletons, not English
+  Bit2(whole) on I:46: miss — constrained=22/22 (in-vocab trivially); output is skeletons, not English
+  Bit2(whole) on III:47: miss — constrained=50/50 (in-vocab trivially); output is skeletons, not English
+  Cit1(chapter) on I:46: miss — constrained=0/22, in-bounds=False, collisions=6
+  Cit1(chapter) on III:47: miss — constrained=0/50, in-bounds=False, collisions=16
+  Cit1(whole) on I:46: miss — constrained=0/22, in-bounds=False, collisions=6
+  Cit1(whole) on III:47: miss — constrained=0/50, in-bounds=False, collisions=16
+  Cit2(chapter) on I:46: miss — constrained=16/22, in-bounds=True, collisions=6
+  Cit2(chapter) on III:47: miss — constrained=34/50, in-bounds=True, collisions=16
+  Cit2(whole) on I:46: miss — constrained=16/22, in-bounds=True, collisions=6
+  Cit2(whole) on III:47: miss — constrained=34/50, in-bounds=True, collisions=16
+
+=== NEGATIVE CONTROL: prose excerpt, I:11 (D8b) ===
+  Family A on pure-prose tokens: constrained=0/13 (expected 0 — no digit selectors); output=''
+
+=== SURVIVOR SUMMARY ===
+  NONE — no variant reaches one-sided extremeness <= 0.31% on every seed with a non-trivial score and D3=hit. All headline metrics are consistent with the profile-matched null in BOTH tails.
+  (Rows flagged ANTI-EXTREME scored unusually LOW vs the null; recorded for completeness, not evidence of structure.)
+
+EXECUTED = True; controls = 10000; seeds = [418, 93]; registry hash = 600942aaba40c196
+Mechanical outputs above carry no interpretive claims (protocol D7/PASS 3).

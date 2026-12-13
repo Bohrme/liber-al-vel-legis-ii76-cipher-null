@@ -1,0 +1,76 @@
+GATE 0 OK — 220 verses loaded (I=66, II=79, III=75)
+Dictionary: loaded
+Ruleset registry hash: 600942aaba40c196 (16 variants)
+
+N_effective_tests = 16; adjusted noise threshold = 99.69th pct
+Controls per ruleset = 10000; seed = 418
+
+=== PASS 1: REAL SEQUENCE vs EXECUTED NULL (per ruleset) ===
+fam it scope    tok         cons   par   pctile      z  d3          flags
+------------------------------------------------------------------------------
+A   1  chapter  print          9  3.00    57.1%  -0.35  miss         (<=noise-threshold)
+A   1  whole    print          9  3.00    52.7%  -0.86  miss         (<=noise-threshold)
+A   1  chapter  manuscript     9  3.00    85.0%   0.24  miss         (<=noise-threshold)
+A   1  whole    manuscript     9  3.00    85.9%  -0.40  miss         (<=noise-threshold)
+A   2  chapter  print         10  2.50    57.0%  -0.25  miss         (<=noise-threshold)
+A   2  whole    print         11  2.75    87.5%   0.57  miss         (<=noise-threshold)
+A   2  chapter  manuscript     9  2.25    49.5%  -0.52  miss         (<=noise-threshold)
+A   2  whole    manuscript    10  2.50    84.7%   0.34  miss         (<=noise-threshold)
+B   1  chapter  print         12  4.00    99.6%   1.40  miss         (<=noise-threshold)
+B   1  whole    print         12  4.00    99.2%   1.21  miss         (<=noise-threshold)
+B   2  chapter  print         12  3.00    93.3%   0.71  miss         (<=noise-threshold)
+B   2  whole    print         12  3.00    88.6%   0.42  miss         (<=noise-threshold)
+C   1  chapter  print          0  0.00   100.0%   0.00  miss         TRIVIAL
+C   1  whole    print          0  0.00   100.0%   0.00  miss         TRIVIAL
+C   2  chapter  print         14  3.50   100.0%   1.70  hit         
+C   2  whole    print         14  3.50   100.0%   1.69  hit         
+
+output strings (mechanical only, first 60 chars):
+  Ait1(chapter,print): 'arpstoval'  residues=5
+  Ait1(whole,print): ''  residues=5
+  Ait1(chapter,manuscript): 'arpstoval'  residues=4
+  Ait1(whole,manuscript): ''  residues=4
+  Ait2(chapter,print): 'pssegpttbggb'  residues=4
+  Ait2(whole,print): 'kkket'  residues=3
+  Ait2(chapter,manuscript): 'pssegpttbggb'  residues=4
+  Ait2(whole,manuscript): 'kkket'  residues=3
+  Bit1(chapter,print): '[BK][Y][X]'  residues=2
+  Bit1(whole,print): '[BK][Y][X]'  residues=2
+  Bit2(chapter,print): '[BK][R][Y][X][V][L]'  residues=2
+  Bit2(whole,print): '[BK][R][Y][X][V][L]'  residues=2
+  Cit1(chapter,print): ''  residues=1
+  Cit1(whole,print): ''  residues=1
+  Cit2(chapter,print): '2-21-22;19;19;2-14-15-6-11-19;15;18;25;25;25;19-17-10-4-11-1'  residues=0
+  Cit2(whole,print): '2-21-22;19;19;2-14-15-6-11-19;15;18;25;25;25;19-17-10-4-11-1'  residues=0
+
+=== HELD-OUT VERSES (D3, unadjusted rule set) ===
+  Ait1(chapter) on I:46: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait1(chapter) on III:47: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait1(whole) on I:46: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait1(whole) on III:47: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait2(chapter) on I:46: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait2(chapter) on III:47: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait2(whole) on I:46: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait2(whole) on III:47: miss — no digit tokens; selector-dependent rule cannot anchor
+  Bit1(chapter) on I:46: miss — constrained=17/22 (in-vocab trivially); output is skeletons, not English
+  Bit1(chapter) on III:47: miss — constrained=43/50 (in-vocab trivially); output is skeletons, not English
+  Bit1(whole) on I:46: miss — constrained=22/22 (in-vocab trivially); output is skeletons, not English
+  Bit1(whole) on III:47: miss — constrained=50/50 (in-vocab trivially); output is skeletons, not English
+  Bit2(chapter) on I:46: miss — constrained=22/22 (in-vocab trivially); output is skeletons, not English
+  Bit2(chapter) on III:47: miss — constrained=50/50 (in-vocab trivially); output is skeletons, not English
+  Bit2(whole) on I:46: miss — constrained=22/22 (in-vocab trivially); output is skeletons, not English
+  Bit2(whole) on III:47: miss — constrained=50/50 (in-vocab trivially); output is skeletons, not English
+  Cit1(chapter) on I:46: miss — constrained=0/22, in-bounds=False, collisions=1
+  Cit1(chapter) on III:47: miss — constrained=0/50, in-bounds=False, collisions=1
+  Cit1(whole) on I:46: miss — constrained=0/22, in-bounds=False, collisions=1
+  Cit1(whole) on III:47: miss — constrained=0/50, in-bounds=False, collisions=1
+  Cit2(chapter) on I:46: hit — constrained=16/22, in-bounds=True, collisions=6
+  Cit2(chapter) on III:47: hit — constrained=34/50, in-bounds=True, collisions=16
+  Cit2(whole) on I:46: hit — constrained=16/22, in-bounds=True, collisions=6
+  Cit2(whole) on III:47: hit — constrained=34/50, in-bounds=True, collisions=16
+
+=== NEGATIVE CONTROL: prose excerpt, I:11 (D8b) ===
+  Family A on pure-prose tokens: constrained=0/13 (expected 0 — no digit selectors); output=''
+
+EXECUTED = True; controls = 10000; seed = 418; registry hash = 600942aaba40c196
+Mechanical outputs above carry no interpretive claims (protocol D7/PASS 3).

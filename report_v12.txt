@@ -1,0 +1,114 @@
+GATE 0 OK — 220 verses loaded (I=66, II=79, III=75)
+Dictionary: loaded
+Ruleset registry hash: 600942aaba40c196 (16 variants)
+
+N_effective_tests = 16; adjusted noise threshold = 99.69th pct
+Threshold applies to STRICT tail p_ge = P(null >= real).
+Survival requires clearing the threshold for EVERY seed in [418, 93].
+Controls per ruleset per seed = 10000
+
+=== PASS 1: REAL SEQUENCE vs EXECUTED NULL (per ruleset) ===
+fam it scope    tok         cons   par  p_ge/max  min z  d3          flags
+--------------------------------------------------------------------------------------
+A   1  chapter  print          9  3.00    82.12%  -0.35  miss         (<=noise-threshold)
+     seed 418: p_ge= 81.90%  p_le= 57.10%  z=-0.35
+     seed 93: p_ge= 82.12%  p_le= 58.11%  z=-0.34
+A   1  whole    print          9  3.00   100.00%  -0.87  miss         SURVIVES
+     seed 418: p_ge=100.00%  p_le= 51.47%  z=-0.87
+     seed 93: p_ge=100.00%  p_le= 52.64%  z=-0.85
+A   1  chapter  manuscript     9  3.00    68.97%   0.25  miss         (SEED-SENSITIVE) (<=noise-threshold)
+     seed 418: p_ge= 68.97%  p_le= 85.14%  z= 0.25
+     seed 93: p_ge= 67.74%  p_le= 84.70%  z= 0.26
+A   1  whole    manuscript     9  3.00   100.00%  -0.39  miss         SURVIVES
+     seed 418: p_ge=100.00%  p_le= 86.11%  z=-0.39
+     seed 93: p_ge=100.00%  p_le= 86.15%  z=-0.39
+A   2  chapter  print         10  2.50    76.95%  -0.27  miss         (<=noise-threshold)
+     seed 418: p_ge= 76.95%  p_le= 56.54%  z=-0.27
+     seed 93: p_ge= 76.08%  p_le= 56.86%  z=-0.26
+A   2  whole    print         11  2.75    47.40%   0.57  miss         (<=noise-threshold)
+     seed 418: p_ge= 47.40%  p_le= 87.65%  z= 0.58
+     seed 93: p_ge= 47.37%  p_le= 87.34%  z= 0.57
+A   2  chapter  manuscript     9  2.25    85.51%  -0.53  miss         (<=noise-threshold)
+     seed 418: p_ge= 85.51%  p_le= 49.57%  z=-0.53
+     seed 93: p_ge= 84.96%  p_le= 50.20%  z=-0.51
+A   2  whole    manuscript    10  2.50    57.86%   0.33  miss         (<=noise-threshold)
+     seed 418: p_ge= 57.86%  p_le= 84.58%  z= 0.33
+     seed 93: p_ge= 57.74%  p_le= 84.43%  z= 0.33
+B   1  chapter  print         12  4.00    29.52%   1.37  miss         (SEED-SENSITIVE) (<=noise-threshold)
+     seed 418: p_ge= 28.39%  p_le= 99.63%  z= 1.40
+     seed 93: p_ge= 29.52%  p_le= 99.67%  z= 1.37
+B   1  whole    print         12  4.00    39.12%   1.20  miss         (<=noise-threshold)
+     seed 418: p_ge= 38.70%  p_le= 99.30%  z= 1.21
+     seed 93: p_ge= 39.12%  p_le= 99.35%  z= 1.20
+B   2  chapter  print         12  3.00    47.77%   0.71  miss         (<=noise-threshold)
+     seed 418: p_ge= 47.27%  p_le= 93.22%  z= 0.72
+     seed 93: p_ge= 47.77%  p_le= 93.32%  z= 0.71
+B   2  whole    print         12  3.00    60.72%   0.39  miss         (<=noise-threshold)
+     seed 418: p_ge= 60.43%  p_le= 87.95%  z= 0.39
+     seed 93: p_ge= 60.72%  p_le= 88.18%  z= 0.40
+C   1  chapter  print          0  0.00   100.00%   0.00  miss         TRIVIAL SURVIVES
+     seed 418: p_ge=100.00%  p_le=100.00%  z= 0.00
+     seed 93: p_ge=100.00%  p_le=100.00%  z= 0.00
+C   1  whole    print          0  0.00   100.00%   0.00  miss         TRIVIAL SURVIVES
+     seed 418: p_ge=100.00%  p_le=100.00%  z= 0.00
+     seed 93: p_ge=100.00%  p_le=100.00%  z= 0.00
+C   2  chapter  print         14  3.50    13.93%   1.72  hit          (<=noise-threshold)
+     seed 418: p_ge= 13.93%  p_le=100.00%  z= 1.72
+     seed 93: p_ge= 13.85%  p_le=100.00%  z= 1.73
+C   2  whole    print         14  3.50    13.93%   1.72  hit          (<=noise-threshold)
+     seed 418: p_ge= 13.93%  p_le=100.00%  z= 1.72
+     seed 93: p_ge= 13.85%  p_le=100.00%  z= 1.73
+
+output strings (mechanical only, first 60 chars):
+  Ait1(chapter,print): 'arpstoval'  residues=5
+  Ait1(whole,print): ''  residues=5
+  Ait1(chapter,manuscript): 'arpstoval'  residues=4
+  Ait1(whole,manuscript): ''  residues=4
+  Ait2(chapter,print): 'pssegpttbggb'  residues=4
+  Ait2(whole,print): 'kkket'  residues=3
+  Ait2(chapter,manuscript): 'pssegpttbggb'  residues=4
+  Ait2(whole,manuscript): 'kkket'  residues=3
+  Bit1(chapter,print): '[BK][Y][X]'  residues=2
+  Bit1(whole,print): '[BK][Y][X]'  residues=2
+  Bit2(chapter,print): '[BK][R][Y][X][V][L]'  residues=2
+  Bit2(whole,print): '[BK][R][Y][X][V][L]'  residues=2
+  Cit1(chapter,print): ''  residues=1
+  Cit1(whole,print): ''  residues=1
+  Cit2(chapter,print): '2-21-22;19;19;2-14-15-6-11-19;15;18;25;25;25;19-17-10-4-11-1'  residues=0
+  Cit2(whole,print): '2-21-22;19;19;2-14-15-6-11-19;15;18;25;25;25;19-17-10-4-11-1'  residues=0
+
+=== HELD-OUT VERSES (D3, unadjusted rule set) ===
+  Ait1(chapter) on I:46: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait1(chapter) on III:47: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait1(whole) on I:46: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait1(whole) on III:47: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait2(chapter) on I:46: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait2(chapter) on III:47: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait2(whole) on I:46: miss — no digit tokens; selector-dependent rule cannot anchor
+  Ait2(whole) on III:47: miss — no digit tokens; selector-dependent rule cannot anchor
+  Bit1(chapter) on I:46: miss — constrained=17/22 (in-vocab trivially); output is skeletons, not English
+  Bit1(chapter) on III:47: miss — constrained=43/50 (in-vocab trivially); output is skeletons, not English
+  Bit1(whole) on I:46: miss — constrained=22/22 (in-vocab trivially); output is skeletons, not English
+  Bit1(whole) on III:47: miss — constrained=50/50 (in-vocab trivially); output is skeletons, not English
+  Bit2(chapter) on I:46: miss — constrained=22/22 (in-vocab trivially); output is skeletons, not English
+  Bit2(chapter) on III:47: miss — constrained=50/50 (in-vocab trivially); output is skeletons, not English
+  Bit2(whole) on I:46: miss — constrained=22/22 (in-vocab trivially); output is skeletons, not English
+  Bit2(whole) on III:47: miss — constrained=50/50 (in-vocab trivially); output is skeletons, not English
+  Cit1(chapter) on I:46: miss — constrained=0/22, in-bounds=False, collisions=6
+  Cit1(chapter) on III:47: miss — constrained=0/50, in-bounds=False, collisions=16
+  Cit1(whole) on I:46: miss — constrained=0/22, in-bounds=False, collisions=6
+  Cit1(whole) on III:47: miss — constrained=0/50, in-bounds=False, collisions=16
+  Cit2(chapter) on I:46: miss — constrained=16/22, in-bounds=True, collisions=6
+  Cit2(chapter) on III:47: miss — constrained=34/50, in-bounds=True, collisions=16
+  Cit2(whole) on I:46: miss — constrained=16/22, in-bounds=True, collisions=6
+  Cit2(whole) on III:47: miss — constrained=34/50, in-bounds=True, collisions=16
+
+=== NEGATIVE CONTROL: prose excerpt, I:11 (D8b) ===
+  Family A on pure-prose tokens: constrained=0/13 (expected 0 — no digit selectors); output=''
+
+=== SURVIVOR SUMMARY ===
+  Ait1(whole,print): cons=9/14, min p_ge=100.00%, D3=miss [output '' below minimum-length threshold (TRIVIAL)]
+  Ait1(whole,manuscript): cons=9/13, min p_ge=100.00%, D3=miss [output '' below minimum-length threshold (TRIVIAL)]
+
+EXECUTED = True; controls = 10000; seeds = [418, 93]; registry hash = 600942aaba40c196
+Mechanical outputs above carry no interpretive claims (protocol D7/PASS 3).
