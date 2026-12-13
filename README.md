@@ -1,4 +1,4 @@
-# LIBER AL II:76 — Disciplined Cipher Evaluation: Run Archive
+# LIBER AL VLE LEGIS II:76 — Disciplined Cipher Evaluation: Run Archive
 
 **Verdict: NONE.** No pre-registered cipher hypothesis for Liber AL vel Legis II:76
 distinguishes the verse from a profile-matched random sequence. This repository is the
